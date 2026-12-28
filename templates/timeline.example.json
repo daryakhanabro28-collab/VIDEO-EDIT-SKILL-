@@ -1,0 +1,79 @@
+{
+  "project_title": "Original Retention-Edited Video",
+  "aspect_ratio": "16:9",
+  "resolution": "1920x1080",
+  "fps": 30,
+  "audio_master": {
+    "target_lufs": -14.0,
+    "true_peak_dbtp": -1.0,
+    "sample_rate_hz": 48000,
+    "dialogue_music_separation_db": 14
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "start_time": "00:00.000",
+      "end_time": "00:04.500",
+      "duration": 4.5,
+      "narration_segment": "Immediate hook stating the premise clearly with zero filler.",
+      "visual_objective": "Show the core premise in frame one.",
+      "required_footage": "Primary hook visual matching title expectation.",
+      "editing_technique": "Tight hard cut opening with immediate motion",
+      "cut_type": "hard",
+      "transition": "none",
+      "speed_changes": "100%",
+      "zoom_behavior": "smooth push 100->110% over 0.4s",
+      "effects": "subtle focus vignette",
+      "music_requirements": "Driving pulse 118 BPM, starts on frame 1, ducked -22 dBFS",
+      "sound_effects": [
+        { "type": "sub_drop", "offset_s": 0.0, "relative_db": -10 }
+      ],
+      "audio_sync": "Sub drop locked to first frame and opening word",
+      "production_method": "user"
+    },
+    {
+      "scene_id": 2,
+      "start_time": "00:04.500",
+      "end_time": "00:09.000",
+      "duration": 4.5,
+      "narration_segment": "Fast rule or key fact explanation supported by a crisp cutaway.",
+      "visual_objective": "Make the key rule visually obvious in one glance.",
+      "required_footage": "Illustrative B-roll or clean code-generated graphic overlay.",
+      "editing_technique": "J-cut into B-roll with graphic callout",
+      "cut_type": "j-cut (-0.20s audio lead)",
+      "transition": "flash (10 frames)",
+      "speed_changes": "100%",
+      "zoom_behavior": "punch-in 112% on emphasized word",
+      "effects": "10-frame brightness pop",
+      "music_requirements": "Strip drums to light rhythmic bed 96 BPM, ducked -25 dBFS",
+      "sound_effects": [
+        { "type": "whoosh", "offset_s": -0.15, "relative_db": -12 },
+        { "type": "pop", "offset_s": 1.4, "relative_db": -14 }
+      ],
+      "audio_sync": "Whoosh peaks on cut frame; UI pop hits on graphic entrance",
+      "production_method": "hybrid"
+    },
+    {
+      "scene_id": 3,
+      "start_time": "00:09.000",
+      "end_time": "00:14.000",
+      "duration": 5.0,
+      "narration_segment": "Tension build followed by a crisp silence beat and the payoff reveal.",
+      "visual_objective": "Deliver high-contrast payoff moment cleanly.",
+      "required_footage": "Reveal footage or animated result card.",
+      "editing_technique": "Strategic silence drop into impact reveal",
+      "cut_type": "impact",
+      "transition": "none",
+      "speed_changes": "100%",
+      "zoom_behavior": "static hold to let reaction breathe",
+      "effects": "damped camera shake 0.25s on reveal frame",
+      "music_requirements": "Mute 0.4s before reveal, then resume upbeat resolution bed",
+      "sound_effects": [
+        { "type": "riser", "offset_s": 0.0, "relative_db": -14 },
+        { "type": "sub_drop", "offset_s": 2.4, "relative_db": -8 }
+      ],
+      "audio_sync": "Riser stops cleanly into 0.4s silence; impact + shake lock at 2.4s",
+      "production_method": "user"
+    }
+  ]
+}
